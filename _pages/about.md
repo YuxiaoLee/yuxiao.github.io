@@ -26,7 +26,7 @@ redirect_from:
       <a href="https://github.com/YuxiaoLee" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://www.linkedin.com/in/yuxiao-li-44387524a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="{{ '/cv/' | relative_url }}">CV</a>
-      <a href="mailto:li.yuxiao@northeastern.edu">li.yuxiao@northeastern.edu</a>
+      <a class="email-link" href="mailto:li.yuxiao@northeastern.edu"><svg class="email-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 4h20a1 1 0 0 1 .7.3L12 13 1.3 4.3A1 1 0 0 1 2 4Zm-1 2.1 10.4 8.5a1 1 0 0 0 1.2 0L23 6.1V19a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1Z"/></svg><span>li.yuxiao@northeastern.edu</span></a>
     </div>
   </div>
   <div class="portrait-wrap">
