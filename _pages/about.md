@@ -26,7 +26,7 @@ redirect_from:
       <a href="https://github.com/YuxiaoLee" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="https://www.linkedin.com/in/yuxiao-li-44387524a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="{{ '/cv/' | relative_url }}">CV</a>
-      <a href="mailto:li.yuxiao@northeastern.edu">Email</a>
+      <a href="mailto:li.yuxiao@northeastern.edu">li.yuxiao@northeastern.edu</a>
     </div>
   </div>
   <div class="portrait-wrap">
