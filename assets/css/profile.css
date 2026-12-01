@@ -168,3 +168,10 @@ p{margin:0 0 15px}
 .paper-row.no-figure{display:block;padding-left:0}
 .paper-row.has-figure .paper-thumbnail{background:#fff}
 .paper-row.has-figure .paper-thumbnail img{object-fit:contain}
+
+/* Visible, selectable email address with a neutral envelope icon. */
+.email-link{display:inline-flex;align-items:center;gap:7px;max-width:100%;vertical-align:middle;color:var(--accent);text-decoration:none}
+.email-link .email-icon{flex:none;width:16px;height:16px;color:#80868d}
+.email-link span{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere;min-width:0}
+.link-line .email-link::after{content:none}
+.footer-links .email-link{color:var(--accent)}
