@@ -12,7 +12,7 @@ redirect_from:
   <div>
     <div class="eyebrow">Hello, I'm</div>
     <h1 id="intro-title">Yuxiao Li</h1>
-    <div class="role">Ph.D. Student in Electrical Engineering · <a href="https://www.northeastern.edu/" target="_blank" rel="noopener noreferrer">Northeastern University</a></div>
+    <div class="role">Ph.D. Student in ECE · <a href="https://www.northeastern.edu/" target="_blank" rel="noopener noreferrer">Northeastern University</a></div>
     <p class="lead">I am a Ph.D. researcher advised by <strong>Prof. Yongmin Liu</strong>. My work focuses on <strong>scientific machine learning, nanophotonic inverse design, and optical computing</strong>, especially physics-aware neural models for electromagnetic systems.</p>
     <p class="muted">I am part of the <a href="https://ymllab.sites.northeastern.edu/our-team/" target="_blank" rel="noopener noreferrer">Liu Lab</a> at Northeastern University. In 2026, I worked as a Machine Learning Engineering Intern at <strong>Mitsubishi Electric Research Laboratories (MERL)</strong> in Cambridge, MA.</p>
     <div class="internship">
