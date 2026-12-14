@@ -5,10 +5,43 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
-<title>{% if page.permalink == '/' %}Yuxiao Li | Researcher{% else %}{{ page.title | escape }} | Yuxiao Li{% endif %}</title>
+<title>{% if page.permalink == '/' %}Yuxiao Li | Ph.D. Researcher at Northeastern University{% else %}{{ page.title | escape }} | Yuxiao Li{% endif %}</title>
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="{{ '/assets/images/yl-mark.svg' | relative_url }}" type="image/svg+xml">
 <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+{% if page.permalink == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://yuxiaolee.github.io/yuxiao.github.io/#person",
+    "name": "Yuxiao Li",
+    "url": "https://yuxiaolee.github.io/yuxiao.github.io/",
+    "description": "Ph.D. researcher in scientific machine learning, nanophotonics, and optical neural networks at Northeastern University.",
+    "jobTitle": "Ph.D. Researcher",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Northeastern University",
+      "url": "https://www.northeastern.edu/"
+    },
+    "knowsAbout": [
+      "Scientific machine learning",
+      "Computational electromagnetics",
+      "Nanophotonics",
+      "Photonic inverse design",
+      "Optical neural networks"
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=13Al7_kAAAAJ&hl=en",
+      "https://github.com/YuxiaoLee",
+      "https://www.linkedin.com/in/yuxiao-li-44387524a/"
+    ]
+  }
+}
+</script>
+{% endif %}
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
